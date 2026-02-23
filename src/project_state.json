@@ -1,0 +1,89 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Birthday website for Zainab with personalized message, best wishes, prayers, and fireworks background",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Romantic birthday background with soft bokeh hearts and warm golden lighting (birthday-background.dim_1920x1080.png)\n- Decorative heart border frame with elegant floral accents in rose gold tones (heart-border.dim_800x600.png)\n- Birthday cake illustration with candles and sparkles in warm romantic colors (birthday-cake.dim_400x400.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-birthday-greeting-page-displaying-happy-birthday-zainab-as-the-main-heading-with-a-unique-romantic-visual-style-featuring-warm-colors-elegant-typography-and-heartfelt-design-elements",
+      "title": "Create a birthday greeting page displaying 'Happy Birthday Zainab' as the main heading with a unique, romantic visual style featuring warm colors, elegant typography, and heartfelt design elements",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-the-personalized-message-tum-abdullah-ki-jan-ho-kabi-bhool-ni-skta-tumha-in-a-unique-decorative-style-with-special-formatting-that-makes-it-stand-out-as-a-heartfelt-declaration",
+      "title": "Display the personalized message 'Tum Abdullah ki Jan ho kabi Bhool ni skta tumha' in a unique, decorative style with special formatting that makes it stand out as a heartfelt declaration",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-section-displaying-best-wishes-and-heartfelt-prayers-for-zainab-s-birthday-written-in-an-affectionate-and-sincere-tone",
+      "title": "Add a section displaying best wishes and heartfelt prayers for Zainab's birthday, written in an affectionate and sincere tone",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-animated-fireworks-in-the-background-that-play-continuously-or-on-user-interaction-to-create-a-celebratory-atmosphere",
+      "title": "Implement animated fireworks in the background that play continuously or on user interaction to create a celebratory atmosphere",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-cohesive-visual-theme-across-the-entire-page-using-romantic-colors-such-as-soft-pinks-golds-or-warm-reds-elegant-typography-with-script-or-decorative-fonts-for-key-messages-and-thoughtful-spacing-that-creates-an-intimate-celebratory-atmosphere-ensure-the-design-feels-personal-and-special-rather-than-generic",
+      "title": "Apply a cohesive visual theme across the entire page using romantic colors (such as soft pinks, golds, or warm reds), elegant typography with script or decorative fonts for key messages, and thoughtful spacing that creates an intimate, celebratory atmosphere. Ensure the design feels personal and special rather than generic.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-generated-birthday-themed-images-and-decorative-elements-as-static-assets-from-frontend-public-assets-generated-to-enhance-the-romantic-and-celebratory-visual-experience",
+      "title": "Render generated birthday-themed images and decorative elements as static assets from frontend/public/assets/generated to enhance the romantic and celebratory visual experience",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Birthday greeting page with unique styling for Zainab",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Display personalized message 'Tum Abdullah ki Jan ho kabi Bhool ni skta tumha' in unique style",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Best wishes and prayers section",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Animated fireworks background",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Zainab Birthday Website",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

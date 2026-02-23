@@ -1,0 +1,9 @@
+{
+  "frontend/src/App.tsx": "Main birthday page component featuring animated fireworks background, birthday greeting for Zainab, personalized message, wishes section, and decorative images with romantic styling and footer attribution.",
+  "frontend/src/components/Fireworks.tsx": "Canvas-based fireworks animation component that continuously generates colorful firework explosions with particles using romantic color palette (pinks, golds, roses) for celebratory background effect.",
+  "frontend/src/components/PersonalMessage.tsx": "Decorative card component displaying the personalized message \"Tum Abdullah ki Jan ho kabi Bhool ni skta tumha\" with elegant borders, heart decorations, and romantic styling.",
+  "frontend/src/components/WishesSection.tsx": "Section component displaying three wish cards (Endless Love & Joy, Dreams Come True, Blessings & Prayers) with icons, descriptions, and a closing message, all styled with romantic theme.",
+  "frontend/src/index.css": "Global styles defining romantic OKLCH color palette (rose-gold, champagne, romantic-pink), custom font imports (Great Vibes, Playfair Display, Cormorant Garamond), animations (fade-in-up, pulse-heart, bounce-slow), and text glow effects.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending theme with romantic color tokens, custom font families (script, elegant, urdu), increased border radius values, custom animations and keyframes for the birthday website.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file for React Query hooks; no backend queries needed for this static birthday page."
+}

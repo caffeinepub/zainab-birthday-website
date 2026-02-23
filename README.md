@@ -1,2 +1,3 @@
-# zainab-birthday-website
-Exported from Caffeine project: Zainab Birthday Website
+## Zainab Birthday Website
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

@@ -1,0 +1,18 @@
+{
+  "backend/main.mo": "Empty Motoko actor serving as a placeholder backend with no functionality implemented.",
+  "feature_evidence.json": "Feature evidence report documenting five implemented features for a birthday greeting page including heading, personalized message, wishes section, fireworks animation, and cohesive romantic visual theme.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of frontend source files describing components, styling, and configuration for the birthday website.",
+  "frontend/index.css": "Tailwind CSS base configuration defining CSS custom properties for light and dark themes using OKLCH color space with variables for backgrounds, foregrounds, borders, and chart colors.",
+  "frontend/index.html": "HTML entry point with UTF-8 charset, viewport meta tag, page title 'Zainab Birthday Website', and script loading the React app from main.tsx.",
+  "frontend/src/App.tsx": "Main React component rendering a birthday page with fireworks background, birthday greeting, personal message, wishes section, decorative images, and footer with caffeine.ai attribution.",
+  "frontend/src/components/Fireworks.tsx": "Canvas-based fireworks animation component using requestAnimationFrame to render continuous colorful firework explosions with particles in romantic colors (gold, pink, rose).",
+  "frontend/src/components/PersonalMessage.tsx": "Decorative card component displaying the Urdu message 'Tum Abdullah ki Jan ho kabi Bhool ni skta tumha' with heart decorations, gradient borders, and romantic styling.",
+  "frontend/src/components/WishesSection.tsx": "Section component rendering three wish cards (Endless Love & Joy, Dreams Come True, Blessings & Prayers) with icons, descriptions, and a closing message in romantic theme.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and manages an authenticated or anonymous backend actor using Internet Identity, invalidating dependent queries when the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context provider and hook for Internet Identity authentication, managing login state, identity persistence, and delegation validation with configurable AuthClient options.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file for React Query hooks to interact with the backend; currently no backend queries are implemented.",
+  "frontend/src/index.css": "Global CSS with Tailwind configuration defining a romantic color palette (rose gold, champagne, pinks), custom font families (Great Vibes, Playfair Display, Cormorant Garamond), and animation utilities for the birthday page theme.",
+  "frontend/src/main.tsx": "Application entry point that sets up React Query, Internet Identity provider, and renders the root App component.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration extending the theme with romantic colors (rose-gold, champagne, romantic-pink), custom border radius, shadows, fonts, and keyframe animations for the birthday website.",
+  "project_state.json": "Project state tracking completed features for a romantic birthday website for Zainab, including personalized messages, prayers, fireworks animations, and romantic visual theming with generated image assets."
+}

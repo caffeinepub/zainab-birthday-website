@@ -1,0 +1,130 @@
+{
+  "kind": "build_request",
+  "title": "Create birthday website for Zainab with personalized message and fireworks",
+  "projectName": "Zainab Birthday",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a birthday greeting page displaying 'Happy Birthday Zainab' as the main heading with a unique, romantic visual style featuring warm colors, elegant typography, and heartfelt design elements",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create a website for my girlfriend's birthday wishing her birthday with a unique style",
+          "My girlfriend name is Zainab"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Page displays 'Happy Birthday Zainab' prominently",
+        "Design uses a romantic, unique visual style distinct from blue/purple defaults",
+        "Typography and layout convey warmth and celebration"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Display the personalized message 'Tum Abdullah ki Jan ho kabi Bhool ni skta tumha' in a unique, decorative style with special formatting that makes it stand out as a heartfelt declaration",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Also write that \"Tum Abdullah ki Jan ho kabi Bhool ni skta tumha \" in a unique style"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Message is displayed exactly as provided",
+        "Text styling is unique and visually distinct from other content",
+        "Formatting emphasizes the romantic nature of the message"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Add a section displaying best wishes and heartfelt prayers for Zainab's birthday, written in an affectionate and sincere tone",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "with best wishes and prayers 💖"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Section contains birthday wishes content",
+        "Section includes prayers or blessings",
+        "Tone is warm, personal, and heartfelt"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Implement animated fireworks in the background that play continuously or on user interaction to create a celebratory atmosphere",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "fire works in background"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Fireworks animation is visible in the background",
+        "Animation does not obscure main content",
+        "Fireworks create a festive, celebratory effect"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Apply a cohesive visual theme across the entire page using romantic colors (such as soft pinks, golds, or warm reds), elegant typography with script or decorative fonts for key messages, and thoughtful spacing that creates an intimate, celebratory atmosphere. Ensure the design feels personal and special rather than generic.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Color scheme uses romantic, warm tones consistently",
+        "Typography includes decorative or script fonts for emphasis",
+        "Overall design feels cohesive and intentionally romantic",
+        "Layout creates an intimate, special atmosphere"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Render generated birthday-themed images and decorative elements as static assets from frontend/public/assets/generated to enhance the romantic and celebratory visual experience",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Generated images are loaded from the correct static assets path",
+        "Images integrate seamlessly with the overall design",
+        "Images enhance the birthday theme"
+      ]
+    }
+  ],
+  "constraints": [
+    "Message 'Tum Abdullah ki Jan ho kabi Bhool ni skta tumha' must be displayed exactly as provided",
+    "Fireworks animation must not interfere with text readability"
+  ],
+  "nonGoals": [
+    "Backend data storage or user authentication",
+    "Multiple pages or navigation",
+    "Dynamic content management",
+    "Interactive features beyond fireworks animation"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Romantic birthday background with soft bokeh hearts and warm golden lighting (birthday-background.dim_1920x1080.png)",
+      "Decorative heart border frame with elegant floral accents in rose gold tones (heart-border.dim_800x600.png)",
+      "Birthday cake illustration with candles and sparkles in warm romantic colors (birthday-cake.dim_400x400.png)"
+    ],
+    "edits": []
+  }
+}

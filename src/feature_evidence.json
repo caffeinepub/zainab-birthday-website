@@ -1,0 +1,120 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-birthday-greeting-page-displaying-happy-birthday-zainab-as-the-main-heading-with-a-unique-romantic-visual-style-featuring-warm-colors-elegant-typography-and-heartfelt-design-elements",
+      "featureTitle": "Create a birthday greeting page displaying 'Happy Birthday Zainab' as the main heading with a unique, romantic visual style featuring warm colors, elegant typography, and heartfelt design elements",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-display-the-personalized-message-tum-abdullah-ki-jan-ho-kabi-bhool-ni-skta-tumha-in-a-unique-decorative-style-with-special-formatting-that-makes-it-stand-out-as-a-heartfelt-declaration",
+      "featureTitle": "Display the personalized message 'Tum Abdullah ki Jan ho kabi Bhool ni skta tumha' in a unique, decorative style with special formatting that makes it stand out as a heartfelt declaration",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/PersonalMessage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-section-displaying-best-wishes-and-heartfelt-prayers-for-zainab-s-birthday-written-in-an-affectionate-and-sincere-tone",
+      "featureTitle": "Add a section displaying best wishes and heartfelt prayers for Zainab's birthday, written in an affectionate and sincere tone",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/WishesSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-animated-fireworks-in-the-background-that-play-continuously-or-on-user-interaction-to-create-a-celebratory-atmosphere",
+      "featureTitle": "Implement animated fireworks in the background that play continuously or on user interaction to create a celebratory atmosphere",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Fireworks.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-cohesive-visual-theme-across-the-entire-page-using-romantic-colors-such-as-soft-pinks-golds-or-warm-reds-elegant-typography-with-script-or-decorative-fonts-for-key-messages-and-thoughtful-spacing-that-creates-an-intimate-celebratory-atmosphere-ensure-the-design-feels-personal-and-special-rather-than-generic",
+      "featureTitle": "Apply a cohesive visual theme across the entire page using romantic colors (such as soft pinks, golds, or warm reds), elegant typography with script or decorative fonts for key messages, and thoughtful spacing that creates an intimate, celebratory atmosphere. Ensure the design feels personal and special rather than generic.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-render-generated-birthday-themed-images-and-decorative-elements-as-static-assets-from-frontend-public-assets-generated-to-enhance-the-romantic-and-celebratory-visual-experience",
+      "featureTitle": "Render generated birthday-themed images and decorative elements as static assets from frontend/public/assets/generated to enhance the romantic and celebratory visual experience",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

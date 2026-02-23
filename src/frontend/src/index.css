@@ -1,0 +1,246 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Cormorant+Garamond:wght@300;400;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 1.5rem;
+        
+        /* Romantic Color Palette - Light Mode */
+        --background: 0.15 0.08 15;
+        --foreground: 0.95 0.05 25;
+        
+        --card: 0.98 0.03 20;
+        --card-foreground: 0.15 0.08 15;
+        
+        --popover: 0.98 0.03 20;
+        --popover-foreground: 0.15 0.08 15;
+        
+        --primary: 0.65 0.18 25;
+        --primary-foreground: 0.98 0.02 25;
+        
+        --secondary: 0.92 0.08 340;
+        --secondary-foreground: 0.25 0.12 340;
+        
+        --muted: 0.95 0.04 20;
+        --muted-foreground: 0.55 0.06 20;
+        
+        --accent: 0.88 0.12 350;
+        --accent-foreground: 0.20 0.10 350;
+        
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.985 0 0;
+        
+        --border: 0.85 0.08 340;
+        --input: 0.90 0.06 340;
+        --ring: 0.70 0.15 340;
+        
+        /* Custom Romantic Colors */
+        --rose-gold: 0.75 0.15 35;
+        --champagne: 0.92 0.08 50;
+        --romantic-pink: 0.70 0.20 350;
+        --warm-pink: 0.85 0.12 340;
+        
+        --chart-1: 0.70 0.20 350;
+        --chart-2: 0.75 0.15 35;
+        --chart-3: 0.92 0.08 50;
+        --chart-4: 0.65 0.18 25;
+        --chart-5: 0.85 0.12 340;
+    }
+
+    .dark {
+        --background: 0.12 0.08 340;
+        --foreground: 0.95 0.05 50;
+        
+        --card: 0.18 0.10 340;
+        --card-foreground: 0.95 0.05 50;
+        
+        --popover: 0.15 0.10 340;
+        --popover-foreground: 0.95 0.05 50;
+        
+        --primary: 0.85 0.12 35;
+        --primary-foreground: 0.15 0.08 340;
+        
+        --secondary: 0.25 0.12 340;
+        --secondary-foreground: 0.92 0.08 50;
+        
+        --muted: 0.22 0.10 340;
+        --muted-foreground: 0.65 0.08 50;
+        
+        --accent: 0.30 0.15 350;
+        --accent-foreground: 0.92 0.08 50;
+        
+        --destructive: 0.704 0.191 22.216;
+        --destructive-foreground: 0.95 0.05 50;
+        
+        --border: 0.25 0.10 340;
+        --input: 0.28 0.12 340;
+        --ring: 0.70 0.15 340;
+        
+        /* Custom Romantic Colors - Dark Mode */
+        --rose-gold: 0.78 0.18 35;
+        --champagne: 0.90 0.10 50;
+        --romantic-pink: 0.75 0.22 350;
+        --warm-pink: 0.82 0.15 340;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Cormorant Garamond', serif;
+    }
+}
+
+@layer utilities {
+    /* Custom Color Classes */
+    .text-rose-gold {
+        color: oklch(var(--rose-gold));
+    }
+    
+    .text-champagne {
+        color: oklch(var(--champagne));
+    }
+    
+    .text-romantic-pink {
+        color: oklch(var(--romantic-pink));
+    }
+    
+    .text-warm-pink {
+        color: oklch(var(--warm-pink));
+    }
+    
+    .bg-rose-gold {
+        background-color: oklch(var(--rose-gold));
+    }
+    
+    .bg-champagne {
+        background-color: oklch(var(--champagne));
+    }
+    
+    .bg-romantic-pink {
+        background-color: oklch(var(--romantic-pink));
+    }
+    
+    .border-rose-gold {
+        border-color: oklch(var(--rose-gold));
+    }
+    
+    .fill-rose-gold {
+        fill: oklch(var(--rose-gold));
+    }
+    
+    .fill-romantic-pink {
+        fill: oklch(var(--romantic-pink));
+    }
+    
+    /* Custom Font Classes */
+    .font-script {
+        font-family: 'Great Vibes', cursive;
+        font-weight: 400;
+    }
+    
+    .font-elegant {
+        font-family: 'Playfair Display', serif;
+        font-weight: 600;
+    }
+    
+    .font-urdu {
+        font-family: 'Cormorant Garamond', serif;
+        font-weight: 600;
+        font-style: italic;
+    }
+    
+    /* Custom Animations */
+    @keyframes fade-in-up {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    @keyframes fade-in {
+        from {
+            opacity: 0;
+        }
+        to {
+            opacity: 1;
+        }
+    }
+    
+    @keyframes pulse-heart {
+        0%, 100% {
+            transform: scale(1);
+        }
+        50% {
+            transform: scale(1.2);
+        }
+    }
+    
+    @keyframes bounce-slow {
+        0%, 100% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(-20px);
+        }
+    }
+    
+    .animate-fade-in-up {
+        animation: fade-in-up 1s ease-out forwards;
+    }
+    
+    .animate-fade-in {
+        animation: fade-in 1.5s ease-out forwards;
+    }
+    
+    .animate-pulse-heart {
+        animation: pulse-heart 2s ease-in-out infinite;
+    }
+    
+    .animate-bounce-slow {
+        animation: bounce-slow 3s ease-in-out infinite;
+    }
+    
+    /* Animation Delays */
+    .animation-delay-200 {
+        animation-delay: 200ms;
+    }
+    
+    .animation-delay-400 {
+        animation-delay: 400ms;
+    }
+    
+    .animation-delay-600 {
+        animation-delay: 600ms;
+    }
+    
+    .animation-delay-800 {
+        animation-delay: 800ms;
+    }
+    
+    .animation-delay-1000 {
+        animation-delay: 1000ms;
+    }
+    
+    .animation-delay-1400 {
+        animation-delay: 1400ms;
+    }
+    
+    /* Text Effects */
+    .drop-shadow-glow {
+        filter: drop-shadow(0 0 20px oklch(var(--rose-gold) / 0.6));
+    }
+    
+    .drop-shadow-glow-strong {
+        filter: drop-shadow(0 0 30px oklch(var(--rose-gold) / 0.8)) drop-shadow(0 0 60px oklch(var(--romantic-pink) / 0.4));
+    }
+}
